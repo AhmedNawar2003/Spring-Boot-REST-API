@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: patients
+
+server:
+  port: 9090
